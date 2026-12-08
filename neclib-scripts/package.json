@@ -1,0 +1,6 @@
+{
+    "name": "neclib-scripts",
+    "version": "0.0.1",
+    "description": "LuaSTG Retro 模块化基础库",
+    "dependencies": {}
+}
